@@ -1,7 +1,7 @@
 # 🚀 SENSAi - AI Career Coach
 
 <div align="center">
-  <img src="public/logo.png" alt="SENSAi Logo" width="200"/>
+  <img src="public/logo." alt="SENSAi Logo" width="200"/>
   
   ### Your Smart Path to a Dream Career 🎯
   
